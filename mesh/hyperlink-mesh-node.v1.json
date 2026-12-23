@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "hyperlink-mesh-node/1",
+  "nodeId": "quantum.framework",
+  "nodeType": "repository",
+  "repository": "IAMCrypticNexus/QuantumFramework",
+  "owner": "IAMCrypticNexus",
+  "canonicalUri": "https://github.com/IAMCrypticNexus/QuantumFramework",
+  "moduleVersion": "1.0.0",
+  "apiVersion": "not-configured",
+  "description": "Wolfram Quantum Framework paclet repository for symbolic quantum states, operations, measurements, channels, circuits, and quantum-system evolution.",
+  "dependencies": [],
+  "capabilities": [],
+  "endpoints": [],
+  "lifecycle": "discovered",
+  "verification": {
+    "status": "unknown",
+    "evidence": [
+      "https://github.com/IAMCrypticNexus/QuantumFramework/blob/main/README.md"
+    ]
+  },
+  "metadata": {
+    "manifestRevision": "1.0.0",
+    "defaultBranch": "main",
+    "meshIntegration": "manifest-only",
+    "transportProtocol": "not-configured",
+    "capabilityAdvertisement": "none",
+    "remoteExecution": false,
+    "activation": "disabled-pending-contract-and-owner-review"
+  }
+}
